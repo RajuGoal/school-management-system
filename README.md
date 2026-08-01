@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # School Management System
 
 A comprehensive web-based platform for educational institutions to manage students, teachers, classes, assignments, materials, grades, and more.
@@ -178,3 +179,7 @@ schoolmanagementsystem@example.com
 ---
 
 © 2023 School Management System. All Rights Reserved.
+=======
+# school-management-system
+A modern School Management System built with React, Vite, Express, MongoDB, and Material UI for managing students, teachers, classes, attendance, and academic records.
+>>>>>>> d7dd887402016b70e90c532f6770ea51c49eb498
